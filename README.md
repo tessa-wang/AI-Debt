@@ -84,7 +84,7 @@ See the [About page](https://tessa-wang.github.io/ai-debt/about.html) for the fu
 
 ## Credits
 
-Built by **[Tessa Wang](https://github.com/tessa-wang)** and **[YOUR NAME](https://github.com/YOUR-USERNAME)**.
+Built by **[Tessa Wang](https://github.com/tessa-wang)**
 
 Inspired by Bloomberg's 2025 graphic of circular AI financing.
 
